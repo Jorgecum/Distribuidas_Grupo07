@@ -17,13 +17,9 @@ Distribuidas_Grupo07/
 
 ## Video de exposición
 
-El archivo `exposiciónPAF_Grupo07.mp4` pesa **506 MB**, por lo que **no se puede subir como archivo normal a GitHub** (límite de 100 MB por archivo).
+El video de exposición (`exposiciónPAF_Grupo07.mp4`) se encuentra en la sección de **Releases** del repositorio:
 
-Opciones recomendadas:
-- Subirlo a **YouTube** (modo *Oculto*), **Google Drive** o **OneDrive** y pegar el enlace aquí.
-- O subirlo como adjunto en **GitHub Releases** (límite de 2 GB por archivo).
-
-> **Enlace al video (GitHub Releases):** https://github.com/Jorgecum/Distribuidas_Grupo07/releases
+https://github.com/Jorgecum/Distribuidas_Grupo07/releases
 
 ---
 
